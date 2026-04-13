@@ -4,7 +4,7 @@ services:
   backend:
     build:
       context: ./backend
-      dockerfile: ../Dockerfile.backend
+      dockerfile: Dockerfile.backend
     container_name: amazon-analytics-backend
     ports:
       - "5000:5000"
@@ -16,7 +16,7 @@ services:
 
   frontend:
     build:
-      context: .
+      context: ./frontend
       dockerfile: Dockerfile.frontend
     container_name: amazon-analytics-frontend
     ports:
